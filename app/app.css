@@ -1,8 +1,106 @@
 @import "tailwindcss";
 
+/* Circe Font Family */
+@font-face {
+  font-family: "Circe";
+  src: url("/fonts/circe_thin.woff2") format("woff2"),
+       url("/fonts/circe_thin.woff") format("woff");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Circe";
+  src: url("/fonts/circe_extralight.woff2") format("woff2"),
+       url("/fonts/circe_extralight.woff") format("woff");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Circe";
+  src: url("/fonts/circe_light.woff2") format("woff2"),
+       url("/fonts/circe_light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Circe";
+  src: url("/fonts/circe.woff2") format("woff2"),
+       url("/fonts/circe.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Circe";
+  src: url("/fonts/circe_bold.woff2") format("woff2"),
+       url("/fonts/circe_bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Circe";
+  src: url("/fonts/circe_extrabold.woff2") format("woff2"),
+       url("/fonts/circe_extrabold.woff") format("woff");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
+  --font-sans: "Circe", ui-sans-serif, system-ui, sans-serif,
     "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  /* Design System Colors from Figma */
+  --color-primary: #8b5cf6;
+  --color-primary-hover: #7c3aed;
+  --color-primary-dark: #6d28d9;
+
+  --color-background-dark: #0a0a0a;
+  --color-background-light: #ffffff;
+
+  --color-input-bg: #1a1a1a;
+  --color-input-border: #2a2a2a;
+  --color-input-text: #ffffff;
+  --color-input-placeholder: #6b7280;
+
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #9ca3af;
+  --color-text-muted: #6b7280;
+
+  /* Gradient */
+  --gradient-hero: linear-gradient(135deg, #8b5cf6 0%, #a855f7 100%);
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 0.75rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+
+  /* Border Radius */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  /* Typography */
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
 }
 
 html,

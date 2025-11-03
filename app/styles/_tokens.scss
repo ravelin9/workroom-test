@@ -1,0 +1,84 @@
+// Fonts
+@font-face {
+  font-family: 'Circe';
+  src: url('/fonts/Circe-Regular.woff2') format('woff2'),
+       url('/fonts/Circe-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circe';
+  src: url('/fonts/Circe-Bold.woff2') format('woff2'),
+       url('/fonts/Circe-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+// Font variables
+$font-family-primary: 'Circe', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+// Color palette - Dark Theme
+$color-bg-dark: #1a1a1a;
+$color-bg-input: #2a2a2a;
+$color-primary: #6b46f2;
+$color-primary-hover: #5a35d8;
+$color-hero-gradient-start: #7b3ff2;
+$color-hero-gradient-end: #a855f7;
+$color-text-primary: #ffffff;
+$color-text-secondary: #9ca3af;
+$color-text-muted: #6b7280;
+$color-error: #ef4444;
+$color-divider: #374151;
+$color-border: #374151;
+$color-success: #10b981;
+
+// Typography
+$font-size-h1: 40px;
+$font-size-h2: 48px;
+$font-size-body: 16px;
+$font-size-small: 14px;
+$font-size-xs: 12px;
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$line-height-tight: 1.2;
+$line-height-normal: 1.5;
+
+// Spacing (8px base scale)
+$spacing-xs: 8px;
+$spacing-sm: 12px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-2xl: 48px;
+$spacing-3xl: 64px;
+$spacing-page: 80px;
+
+// Border radius
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 12px;
+$radius-xl: 16px;
+$border-width: 1px;
+
+// Shadows
+$shadow-card: 0 4px 12px rgba(0, 0, 0, 0.3);
+$shadow-button: 0 2px 8px rgba(107, 70, 242, 0.3);
+$shadow-input-focus: 0 0 0 3px rgba(107, 70, 242, 0.2);
+
+// Transitions
+$transition-base: 150ms ease-in-out;
+$transition-fast: 100ms ease-in-out;
+$transition-slow: 300ms ease-in-out;
+$transition-button: all 0.2s ease;
+
+// Breakpoints
+$breakpoint-sm: 640px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
+$breakpoint-2xl: 1440px;
