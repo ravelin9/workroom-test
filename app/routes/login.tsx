@@ -1,8 +1,8 @@
 import type { Route } from "./+types/login";
 import { PublicRoute } from "~/components/guards";
-import { LoginPage } from "~/pages/LoginPage/LoginPage";
+import LoginPage from "~/pages/LoginPage/LoginPage";
 
-export function meta({}: Route.MetaArgs) {
+export function meta(_: Route.MetaArgs) {
   return [
     { title: "Login - WorkRoom" },
     { name: "description", content: "Log in to access your projects" },
@@ -11,7 +11,7 @@ export function meta({}: Route.MetaArgs) {
 
 export default function Login() {
   return (
-    <PublicRoute>
+    <PublicRoute delayRedirect>
       <LoginPage />
     </PublicRoute>
   );

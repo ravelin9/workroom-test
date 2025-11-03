@@ -1,0 +1,57 @@
+.textField {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+  width: 100%;
+}
+
+.label {
+  font-family: $font-family-base;
+  font-size: $font-size-label;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  line-height: 1.3;
+}
+
+.input {
+  width: 100%;
+  height: 60px;
+  padding: $spacing-md $spacing-lg;
+  background: transparent;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  font-family: $font-family-base;
+  font-size: $font-size-input;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  transition: border-color $transition-base;
+
+  &::placeholder {
+    color: $color-text-secondary;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: $color-primary;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.input--error {
+  border-color: $color-error;
+
+  &:focus {
+    border-color: $color-error;
+  }
+}
+
+.error {
+  font-family: $font-family-base;
+  font-size: $font-size-sm;
+  color: $color-error;
+  margin-top: -4px;
+}

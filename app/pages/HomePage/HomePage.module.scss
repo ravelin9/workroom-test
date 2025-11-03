@@ -1,0 +1,34 @@
+.container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $color-bg-dark;
+  padding: $spacing-page;
+  overflow: hidden;
+}
+
+.content {
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+}
+
+.heading {
+  font-size: $font-size-h1;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-lg;
+  line-height: $line-height-tight;
+}
+
+.text {
+  font-size: $font-size-body;
+  color: $color-text-secondary;
+  margin-bottom: $spacing-2xl;
+  line-height: $line-height-normal;
+}
+
+.logoutButton {
+  min-width: 200px;
+}

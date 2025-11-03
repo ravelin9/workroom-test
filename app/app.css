@@ -3,8 +3,9 @@
 /* Circe Font Family */
 @font-face {
   font-family: "Circe";
-  src: url("/fonts/circe_thin.woff2") format("woff2"),
-       url("/fonts/circe_thin.woff") format("woff");
+  src:
+    url("/fonts/circe_thin.woff2") format("woff2"),
+    url("/fonts/circe_thin.woff") format("woff");
   font-weight: 100;
   font-style: normal;
   font-display: swap;
@@ -12,8 +13,9 @@
 
 @font-face {
   font-family: "Circe";
-  src: url("/fonts/circe_extralight.woff2") format("woff2"),
-       url("/fonts/circe_extralight.woff") format("woff");
+  src:
+    url("/fonts/circe_extralight.woff2") format("woff2"),
+    url("/fonts/circe_extralight.woff") format("woff");
   font-weight: 200;
   font-style: normal;
   font-display: swap;
@@ -21,8 +23,9 @@
 
 @font-face {
   font-family: "Circe";
-  src: url("/fonts/circe_light.woff2") format("woff2"),
-       url("/fonts/circe_light.woff") format("woff");
+  src:
+    url("/fonts/circe_light.woff2") format("woff2"),
+    url("/fonts/circe_light.woff") format("woff");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -30,8 +33,9 @@
 
 @font-face {
   font-family: "Circe";
-  src: url("/fonts/circe.woff2") format("woff2"),
-       url("/fonts/circe.woff") format("woff");
+  src:
+    url("/fonts/circe.woff2") format("woff2"),
+    url("/fonts/circe.woff") format("woff");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -39,8 +43,9 @@
 
 @font-face {
   font-family: "Circe";
-  src: url("/fonts/circe_bold.woff2") format("woff2"),
-       url("/fonts/circe_bold.woff") format("woff");
+  src:
+    url("/fonts/circe_bold.woff2") format("woff2"),
+    url("/fonts/circe_bold.woff") format("woff");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -48,16 +53,18 @@
 
 @font-face {
   font-family: "Circe";
-  src: url("/fonts/circe_extrabold.woff2") format("woff2"),
-       url("/fonts/circe_extrabold.woff") format("woff");
+  src:
+    url("/fonts/circe_extrabold.woff2") format("woff2"),
+    url("/fonts/circe_extrabold.woff") format("woff");
   font-weight: 800;
   font-style: normal;
   font-display: swap;
 }
 
 @theme {
-  --font-sans: "Circe", ui-sans-serif, system-ui, sans-serif,
-    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-sans:
+    "Circe", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 
   /* Design System Colors from Figma */
   --color-primary: #8b5cf6;
@@ -103,9 +110,24 @@
   --font-size-4xl: 2.25rem;
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Circe", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
 html,
 body {
   @apply bg-white dark:bg-gray-950;
+  font-family: "Circe", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  height: 100vh;
+  overflow: hidden;
 
   @media (prefers-color-scheme: dark) {
     color-scheme: dark;

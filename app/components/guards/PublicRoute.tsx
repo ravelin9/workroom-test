@@ -4,12 +4,16 @@ import { useAppSelector } from "~/store/hooks";
 
 interface PublicRouteProps {
   children: ReactNode;
+  delayRedirect?: boolean;
 }
 
-export const PublicRoute = ({ children }: PublicRouteProps) => {
+export const PublicRoute = ({
+  children,
+  delayRedirect = false,
+}: PublicRouteProps) => {
   const isAuthenticated = useAppSelector((state) => state.auth.isAuthenticated);
 
-  if (isAuthenticated) {
+  if (isAuthenticated && !delayRedirect) {
     return <Navigate to="/home" replace />;
   }
 

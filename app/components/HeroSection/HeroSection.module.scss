@@ -1,0 +1,208 @@
+.heroSection {
+  position: relative;
+  width: 54vw;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #7000ff;
+  border-radius: 16px;
+}
+
+.heroTitle {
+  font-family: $font-family-base;
+  font-size: 10vh;
+  font-style: normal;
+  font-weight: 700;
+  color: $color-text-primary;
+  margin: 0;
+  line-height: 100%;
+  text-align: center;
+  background: linear-gradient(
+    180deg,
+    #ffffff 8.5%,
+    rgba(255, 255, 255, 0.6) 89%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  position: absolute;
+  top: 69px;
+  left: 0;
+  right: 0;
+  z-index: 2;
+}
+
+.content {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.personContainer {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.personImage {
+  width: 50vh;
+  height: auto;
+  display: block;
+  flex-shrink: 0;
+  z-index: 6;
+}
+
+.circle1 {
+  position: absolute;
+  top: -155px;
+  border-radius: 100%;
+  background: rgba(255, 255, 255, 0.07);
+}
+.circle2 {
+  position: absolute;
+  top: -25px;
+  border-radius: 100%;
+  background: rgba(255, 255, 255, 0.10);
+}
+.circle3 {
+  position: absolute;
+  top: 100px;
+  border-radius: 100%;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.circle1 {
+  width: 1292px;
+  height: 1292px;
+  z-index: 1;
+}
+
+.circle2 {
+  width: 1059px;
+  height: 1059px;
+  z-index: 2;
+}
+
+.circle3 {
+  width: 836px;
+  height: 836px;
+  z-index: 1;
+}
+
+.card {
+  position: absolute;
+  border-radius: 16px;
+  overflow: visible;
+  transition: transform $transition-base;
+  z-index: 5;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px;
+  }
+}
+
+.card1 {
+  width: 21vw;
+  top: 160px;
+  left: -170px;
+  &:hover {
+    transform: rotate(4deg) scale(1.03);
+  }
+}
+
+.card2 {
+  width: 14vw;
+  top: 185px;
+  right: -80px;
+
+  &:hover {
+    transform: rotate(8deg) scale(1.03);
+  }
+}
+
+.card3 {
+  width: 21vw;
+  bottom: 70px;
+  left: -170px;
+  z-index: 7;
+
+  &:hover {
+    transform: rotate(10deg) scale(1.03);
+  }
+}
+
+.card4 {
+  height: 15.5vw;
+  bottom: 8vh;
+  right: -10vw;
+
+  &:hover {
+    transform: rotate(-10deg) scale(1.03);
+  }
+}
+
+@media (max-width: 1440px) {
+  .heroTitle {
+    font-size: 80px;
+  }
+
+  .personImage {
+    width: 350px;
+  }
+
+  .card {
+    width: 180px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .heroSection {
+    display: none;
+  }
+
+  .heroTitle {
+    font-size: 48px;
+  }
+
+  .personImage {
+    width: 250px;
+  }
+
+  .card {
+    width: 140px;
+  }
+
+  .card1,
+  .card2 {
+    top: -10px;
+  }
+
+  .card3,
+  .card4 {
+    bottom: -10px;
+  }
+
+  .card1,
+  .card3 {
+    left: -70px;
+  }
+
+  .card2,
+  .card4 {
+    right: -70px;
+  }
+}

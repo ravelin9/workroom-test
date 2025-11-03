@@ -1,0 +1,42 @@
+.googleButton {
+  width: 100%;
+  height: 60px;
+  padding: $spacing-md $spacing-lg;
+  background: transparent;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  font-family: $font-family-base;
+  font-size: $font-size-input;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  cursor: pointer;
+  transition: all $transition-base;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-sm;
+  line-height: 1.3;
+
+  &:hover {
+    border-color: rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.02);
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.googleIcon {
+  width: 24px;
+  height: 24px;
+}
+
+.text {
+  line-height: 1;
+}
