@@ -1,10 +1,9 @@
 .container {
   position: fixed;
-  top: $spacing-lg;
-  right: $spacing-lg;
+  inset-block-start: $spacing-lg;
+  inset-inline-end: $spacing-lg;
   z-index: 9999;
-  display: flex;
-  flex-direction: column;
+  display: grid;
   gap: $spacing-sm;
   pointer-events: none;
 

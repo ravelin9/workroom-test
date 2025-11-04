@@ -1,21 +1,27 @@
 .googleButton {
-  width: 100%;
-  height: 60px;
-  padding: $spacing-md $spacing-lg;
+  inline-size: 100%;
+  min-block-size: clamp(2.5rem, 4.5vh, 3rem);
+  padding-block: clamp(0.625rem, 1.5vh, 0.875rem);
+  padding-inline: clamp(1rem, 3vw, 1.5rem);
   background: transparent;
-  border: 1px solid $color-border;
-  border-radius: 12px;
+  border: $border-width solid $color-border;
+  border-radius: $radius-lg;
   font-family: $font-family-base;
-  font-size: $font-size-input;
+  font-size: clamp(0.9375rem, 1.6vw, 1.125rem);
   font-weight: $font-weight-bold;
   color: $color-text-primary;
   cursor: pointer;
   transition: all $transition-base;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: $spacing-sm;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  place-items: center;
+  gap: clamp(0.5rem, 1.5vw, 0.75rem);
   line-height: 1.3;
+
+  @media (max-width: $breakpoint-md) {
+    min-block-size: clamp(2.5rem, 4vh, 3rem);
+    font-size: clamp(0.9375rem, 1.6vw, 1.125rem);
+  }
 
   &:hover {
     border-color: rgba(255, 255, 255, 0.3);
@@ -23,7 +29,7 @@
   }
 
   &:active {
-    transform: translateY(1px);
+    transform: translateY(0.0625rem);
   }
 
   &:disabled {
@@ -33,8 +39,14 @@
 }
 
 .googleIcon {
-  width: 24px;
-  height: 24px;
+  inline-size: clamp(1.25rem, 3vw, 1.5rem);
+  block-size: clamp(1.25rem, 3vw, 1.5rem);
+  object-fit: contain;
+
+  @media (max-width: $breakpoint-md) {
+    inline-size: clamp(1.125rem, 2.5vw, 1.375rem);
+    block-size: clamp(1.125rem, 2.5vw, 1.375rem);
+  }
 }
 
 .text {

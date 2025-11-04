@@ -139,7 +139,7 @@ export default function RegistrationPage() {
                 Log In
               </Link>
             </p>
-            <span style={{ height: '1.5em', visibility: 'hidden' }}>Placeholder</span>
+            <span className={styles.linkPlaceholder}>Forgot Password?</span>
           </div>
 
           <footer className={styles.footer}>
