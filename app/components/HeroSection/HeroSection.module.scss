@@ -59,6 +59,8 @@
 .circle1 {
   position: absolute;
   inset-block-start: -15%;
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
   aspect-ratio: 1;
   inline-size: clamp(40rem, 80vw, 80.75rem);
   border-radius: 50%;
@@ -69,6 +71,8 @@
 .circle2 {
   position: absolute;
   inset-block-start: -2%;
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
   aspect-ratio: 1;
   inline-size: clamp(35rem, 66vw, 66.1875rem);
   border-radius: 50%;
@@ -79,6 +83,8 @@
 .circle3 {
   position: absolute;
   inset-block-start: 10%;
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
   aspect-ratio: 1;
   inline-size: clamp(30rem, 52vw, 52.25rem);
   border-radius: 50%;

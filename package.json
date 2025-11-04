@@ -28,9 +28,6 @@
     "sass": "^1.93.3",
     "zod": "^4.1.12"
   },
-  "overrides": {
-    "p-map": "^3.0.0"
-  },
   "devDependencies": {
     "@react-router/dev": "^7.9.2",
     "@tailwindcss/vite": "^4.1.13",
@@ -49,7 +46,6 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.0.1",
     "jsdom": "^26.1.0",
-    "p-map": "^3.0.0",
     "prettier": "^3.6.2",
     "tailwindcss": "^4.1.13",
     "typescript": "^5.9.2",
